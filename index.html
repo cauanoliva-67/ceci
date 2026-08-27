@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fórmula 1</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #eeeeee;
+            color: #222;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #d90429;
+        }
+
+        article {
+            background-color: white;
+            max-width: 800px;
+            margin: 25px auto;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #d90429;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        button {
+            padding: 8px 15px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            background-color: #d90429;
+            color: white;
+        }
+
+        button:hover {
+            background-color: #a90320;
+        }
+
+        .mensagem {
+            color: #555;
+        }
+
+        hr {
+            display: none;
+        }
+
+        #botao-tema {
+            display: block;
+            margin: 0 auto 25px;
+        }
+
+        body.tema-escuro {
+            background-color: #121212;
+            color: #eeeeee;
+        }
+
+        body.tema-escuro article {
+            background-color: #1e1e1e;
+            color: #eeeeee;
+        }
+
+        body.tema-escuro header h1,
+        body.tema-escuro h2 {
+            color: #ff1744;
+        }
+
+        body.tema-escuro .mensagem {
+            color: #cccccc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Tudo que você precisa saber sobre Fórmula 1</h1>
+        <p>Vou compartilhar conhecimentos e curiosidades sobre Fórmula 1.</p>
+    </header>
+
+    <button id="botao-tema" onclick="alternarTema()">
+        🌙 Tema escuro
+    </button>
+
+    <main>
+
+        <article>
+
+            <img src="formula1.png" alt="Imagem dos pilotos da Fórmula 1">
+
+            <h2>Meu primeiro post</h2>
+
+            <p>
+                Olá, seja bem-vindo(a)! Aqui vou compartilhar curiosidades
+                sobre Fórmula 1 e contar sobre as corridas que aconteceram em 2025.
+            </p>
+
+            <p><strong>Por: Cecília Magatão</strong></p>
+
+            <button onclick="curtir('post1')">
+                👍 <span id="curtidas-post1">0</span>
+            </button>
+
+            <p class="mensagem" id="mensagem-post1"></p>
+
+        </article>
+
+        <article>
+
+            <img src="f1carro.jpeg" alt="Carro de Fórmula 1 em uma corrida">
+
+            <h2>Meu segundo post</h2>
+
+            <p>
+                <strong>Curiosidade da Fórmula 1:</strong>
+                Durante uma corrida, um carro de Fórmula 1 pode atingir
+                velocidades superiores a <strong>350 km/h</strong>.
+            </p>
+
+            <p>
+                Além disso, os pilotos podem perder entre
+                <strong>2 e 3 kg</strong> de peso devido ao calor dentro do
+                carro e ao esforço físico durante a prova.
+            </p>
+
+            <p>
+                Isso mostra como a Fórmula 1 é um esporte que exige muita
+                preparação física, além de carros com tecnologia extremamente avançada.
+            </p>
+
+            <button onclick="curtir('post2')">
+                👍 <span id="curtidas-post2">0</span>
+            </button>
+
+            <p class="mensagem" id="mensagem-post2"></p>
+
+        </article>
+
+        <article>
+
+            <h2>Mais curiosidades sobre Fórmula 1</h2>
+
+            <p>
+                🏎️ <strong>1. Carros muito leves:</strong>
+                Os carros de Fórmula 1 são construídos para serem leves e rápidos,
+                utilizando materiais como fibra de carbono.
+            </p>
+
+            <p>
+                🏁 <strong>2. Pit stop muito rápido:</strong>
+                As equipes conseguem trocar os pneus de um carro em poucos segundos.
+            </p>
+
+            <p>
+                🔥 <strong>3. Temperatura dentro do carro:</strong>
+                O cockpit pode ficar extremamente quente durante uma corrida,
+                exigindo muito preparo físico dos pilotos.
+            </p>
+
+            <p>
+                🧑‍✈️ <strong>4. Pilotos precisam treinar muito:</strong>
+                Os pilotos treinam força, resistência e principalmente o pescoço,
+                pois sofrem forças muito grandes durante curvas, acelerações e freadas.
+            </p>
+
+            <p>
+                🛞 <strong>5. Pneus são muito importantes:</strong>
+                A escolha dos pneus pode mudar completamente a estratégia de uma
+                corrida. Existem pneus macios, médios e duros.
+            </p>
+
+            <p>
+                ⚡ <strong>6. Frenagens muito fortes:</strong>
+                Os carros conseguem frear de velocidades muito altas em distâncias
+                relativamente curtas.
+            </p>
+
+            <p>
+                🌧️ <strong>7. Corridas na chuva:</strong>
+                Quando chove, os pilotos precisam adaptar a pilotagem e as equipes
+                precisam escolher os pneus adequados.
+            </p>
+
+            <p>
+                🏆 <strong>8. Campeonato mundial:</strong>
+                A Fórmula 1 possui um campeonato de pilotos e outro de construtores,
+                disputados ao longo da temporada.
+            </p>
+
+            <p>
+                🌎 <strong>9. Corridas pelo mundo:</strong>
+                O calendário da Fórmula 1 passa por diferentes países e circuitos.
+            </p>
+
+            <p>
+                🚦 <strong>10. Largada:</strong>
+                A largada é um dos momentos mais importantes da corrida, pois os
+                pilotos disputam posições desde os primeiros metros.
+            </p>
+
+            <button onclick="curtir('post3')">
+                👍 <span id="curtidas-post3">0</span>
+            </button>
+
+            <p class="mensagem" id="mensagem-post3"></p>
+
+        </article>
+
+    </main>
+
+
+    <script>
+
+        /* =========================
+           CURTIDAS
+           ========================= */
+
+        function carregarCurtidas() {
+
+            document.getElementById("curtidas-post1").textContent =
+                localStorage.getItem("curtidas-post1") || 0;
+
+            document.getElementById("curtidas-post2").textContent =
+                localStorage.getItem("curtidas-post2") || 0;
+
+            document.getElementById("curtidas-post3").textContent =
+                localStorage.getItem("curtidas-post3") || 0;
+        }
+
+
+        function curtir(post) {
+
+            let total =
+                Number(localStorage.getItem("curtidas-" + post)) || 0;
+
+            let minhasCurtidas =
+                Number(localStorage.getItem("minhas-curtidas-" + post)) || 0;
+
+            if (minhasCurtidas >= 3) {
+
+                document.getElementById("mensagem-" + post).textContent =
+                    "Você já deu o máximo de 3 curtidas.";
+
+                return;
+            }
+
+            total++;
+            minhasCurtidas++;
+
+            localStorage.setItem(
+                "curtidas-" + post,
+                total
+            );
+
+            localStorage.setItem(
+                "minhas-curtidas-" + post,
+                minhasCurtidas
+            );
+
+            document.getElementById("curtidas-" + post).textContent =
+                total;
+
+            document.getElementById("mensagem-" + post).textContent =
+                "Você deu " + minhasCurtidas + " de 3 curtidas.";
+        }
+
+        function alternarTema() {
+
+            document.body.classList.toggle("tema-escuro");
+
+            const temaEscuro =
+                document.body.classList.contains("tema-escuro");
+
+            localStorage.setItem(
+                "tema",
+                temaEscuro ? "escuro" : "claro"
+            );
+
+            atualizarBotaoTema();
+        }
+
+
+        function atualizarBotaoTema() {
+
+            const botao =
+                document.getElementById("botao-tema");
+
+            if (document.body.classList.contains("tema-escuro")) {
+
+                botao.textContent = "☀️ Tema claro";
+
+            } else {
+
+                botao.textContent = "🌙 Tema escuro";
+            }
+        }
+
+
+        function carregarTema() {
+
+            const tema =
+                localStorage.getItem("tema");
+
+            if (tema === "escuro") {
+
+                document.body.classList.add("tema-escuro");
+            }
+
+            atualizarBotaoTema();
+        }
+
+
+        /* CARREGAR TUDO AO ABRIR A PÁGINA */
+
+        carregarCurtidas();
+        carregarTema();
+
+    </script>
+
+</body>
